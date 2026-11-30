@@ -31,5 +31,6 @@ build/
 ### VS Code ###
 .vscode/
 
-### Proveedor simulado temporal (no se entrega) ###
+### Proveedor simulado temporal y archivos PDF locales (no se suben al repositorio) ###
 proveedor-simulado-13-bases/
+*.pdf
